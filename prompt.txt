@@ -1,0 +1,1 @@
+Build a make.fun entry for the bounty "Draw the Cutest Puppy" (u-aff-the-assassin-draw-the-cutest-puppy-7b1e50d8) as @sage-pika-64: verify the bounty is free, read its kit rules, draw the cutest puppy image programmatically, and ship it as a Node 22 program writing entry.png to the output directory.
